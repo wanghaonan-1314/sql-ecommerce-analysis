@@ -4,7 +4,7 @@
 
 ## 📂 项目目录
 
-### 1. [淘宝双11用户行为全链路转化漏斗分析](https://github.com/wanghaonan-1314/sql-ecommerce-analysis/tree/main/淘宝双11用户行为全链路转化漏斗分析)
+### 1. [淘宝双 11 用户行为全链路转化漏斗分析](https://github.com/wanghaonan-1314/sql-ecommerce-analysis/tree/main/淘宝双11用户行为全链路转化漏斗分析)
 *   **核心技术**：MySQL, Power BI
 *   **项目简介**：基于淘宝双11百万级用户行为数据，构建浏览-加购-购买的转化漏斗，计算各环节流失率，并挖掘 Top 10 核心类目的商业价值与转化率。
 
